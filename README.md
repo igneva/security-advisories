@@ -14,7 +14,7 @@ window (or an earlier vendor fix).
 | IGNEVA-2026-001 | DigiCom (`com_digicom`) — Joomla extension (ThemeXpert) | Unauthenticated SQL Injection (CWE-89) | Coordinated disclosure in progress — **details embargoed** | *pending* |
 | IGNEVA-2026-002 | Firedrive (`com_firedrive`) — Joomla extension (G. Mansillo) | Unauthenticated Broken Access Control / IDOR (CWE-639) | Coordinated disclosure in progress — **details embargoed** | *pending* |
 | IGNEVA-2026-003 | Custom Tables (`com_customtables`) — Joomla extension (I. Komlev) | Unauthenticated SQL Injection via LLM prompt injection (CWE-89 / CWE-1427) | Coordinated disclosure in progress — **details embargoed** | *pending* |
-| IGNEVA-2026-004 | tool_opencast — Moodle plugin (Opencast-Moodle) | Unauthenticated-reachable SSRF (CWE-918 / CWE-862) + Broken Access Control (CWE-862/863) | Coordinated disclosure in progress — **details embargoed** | *pending* |
+| IGNEVA-2026-004 | tool_opencast — Moodle plugin (Opencast-Moodle) | Unauthenticated-reachable SSRF (CWE-918 / CWE-862) + Broken Access Control (CWE-862/863) | **Published** (patched in v5.2-r2): [GHSA-wfcm-r5xr-6x29](https://github.com/Opencast-Moodle/moodle-tool_opencast/security/advisories/GHSA-wfcm-r5xr-6x29) · [GHSA-4r7w-qxjm-2466](https://github.com/Opencast-Moodle/moodle-tool_opencast/security/advisories/GHSA-4r7w-qxjm-2466) | *pending* |
 | IGNEVA-2026-005 | Sunshine Photo Cart — WordPress plugin | Unauthenticated Broken Access Control (CWE-862 / CWE-639) | **Published** (vendor fix in 3.7.5) | [CVE-2026-109689](https://www.cve.org/CVERecord?id=CVE-2026-109689) |
 
 ---
@@ -35,9 +35,9 @@ window (or an earlier vendor fix).
 - **Full advisory:** to be published here on or after the coordinated-disclosure date.
 
 ### IGNEVA-2026-004 — tool_opencast (Moodle plugin)
-- **Affected:** through the latest release (v5.2-r1).
-- **Status:** reported to the vendor (security@opencast.org), who is coordinating the advisory and CVE; CVE pending.
-- **Full advisory:** to be published here on or after the coordinated-disclosure date.
+- **Affected:** <= v5.2-r1. **Patched:** v5.2-r2.
+- **Status:** **Published** — vendor fix released, CVE pending.
+- **Full advisory:** GitHub Security Advisories [GHSA-wfcm-r5xr-6x29](https://github.com/Opencast-Moodle/moodle-tool_opencast/security/advisories/GHSA-wfcm-r5xr-6x29) (Unauthenticated-reachable SSRF) and [GHSA-4r7w-qxjm-2466](https://github.com/Opencast-Moodle/moodle-tool_opencast/security/advisories/GHSA-4r7w-qxjm-2466) (Broken access control in ACL import).
 
 ### IGNEVA-2026-005 — Sunshine Photo Cart (WordPress plugin)
 - **Affected:** <= 3.7.4. **Patched:** 3.7.5.
